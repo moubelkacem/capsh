@@ -1,6 +1,6 @@
 # Capsh terms of use
 
-_Last updated: 22 December 2026_
+Last updated: 22 December 2026_
 
 These terms apply when you use Capsh, the caption app for Windows. Capsh is
 installed from the Microsoft Store. The Store's standard application licence
@@ -30,8 +30,7 @@ sell Capsh itself, or redistribute modified copies of it as Capsh.
   Cloud account, under Google's terms and pricing; any charges are between you
   and Google.
 - Capsh includes open-source software, such as FFmpeg (LGPL 2.1) and
-  whisper.cpp (MIT). Each is used under its own licence, listed in
-  **Settings → About** and in `THIRD_PARTY_NOTICES.txt`. You can use your own
+  whisper.cpp (MIT). Each is used under its own licence. You can use your own
   FFmpeg build: **Settings → System → Use my own FFmpeg**.
 
 ## Donations
@@ -57,5 +56,3 @@ use Capsh after a change means you accept the new terms.
 
 Open a discussion at <https://github.com/moubelkacem/capsh/discussions>.
 
-_This text is a plain-language summary, not legal advice. Have it reviewed if
-you need certainty for your country._
