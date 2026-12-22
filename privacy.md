@@ -1,6 +1,6 @@
 # Capsh privacy policy
 
-_Last updated: 22 December 2026. Applies to Capsh for Windows, version 0.1 and later._
+Last updated: 22 December 2026. Applies to Capsh for Windows, version 0.1 and later._
 
 Capsh makes captions for your videos on your own computer. It has no account,
 no advertising and no analytics. The developer does not collect, sell or share
