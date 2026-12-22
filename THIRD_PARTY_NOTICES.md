@@ -10,28 +10,10 @@ remains under its own licence; the full licence texts are on the linked pages an
 | FFmpeg (video processing, separate DLLs and programs) | LGPL 2.1 or later | https://ffmpeg.org/legal.html | Unmodified LGPL build from https://github.com/BtbN/FFmpeg-Builds, used as separate programs and libraries. The exact FFmpeg source code of each version is attached to each release at https://github.com/moubelkacem/capsh/releases. You can use your own FFmpeg build instead: Settings → System → Use my own FFmpeg. |
 | whisper.cpp / ggml (speech recognition engine) | MIT | https://github.com/ggml-org/whisper.cpp |  |
 | OpenAI Whisper models (downloaded on request) | MIT | https://github.com/openai/whisper |  |
-| Silero VAD (speech detection model, downloaded on request) | MIT | https://github.com/snakers4/silero-vad |  |
-| 3D-Speaker CAM++ (speaker detection model, downloaded on request) | Apache 2.0 | https://github.com/modelscope/3D-Speaker |  |
-| llama.cpp / ggml (local translation engine) | MIT | https://github.com/ggml-org/llama.cpp |  |
-| Google Gemma 4 (translation models, downloaded on request) | Apache 2.0 | https://ai.google.dev/gemma | Not affiliated with or endorsed by Google. |
-| JASSUB (caption preview: libass, FriBidi, FreeType, HarfBuzz compiled to WebAssembly) | LGPL 2.1 or later; libass ISC; FreeType FTL; HarfBuzz MIT | https://github.com/ThaUnknown/jassub | Unmodified. Portions of this software are copyright © The FreeType Project (www.freetype.org). All rights reserved. |
-| Tauri (application framework) | MIT or Apache 2.0 | https://tauri.app |  |
-| React | MIT | https://react.dev |  |
 | Noto Sans, Noto Serif, Noto Sans Arabic, Noto Sans CJK, Noto Emoji fonts | SIL Open Font License 1.1 | https://notofonts.github.io |  |
 | Anton, Montserrat fonts | SIL Open Font License 1.1 | https://fonts.google.com |  |
 | Microsoft Visual C++ runtime | Microsoft Visual C++ Redistributable licence | https://learn.microsoft.com/cpp/windows/redistributing-visual-cpp-files |  |
 | Vulkan loader (part of the graphics driver; not shipped) | Apache 2.0 | https://github.com/KhronosGroup/Vulkan-Loader |  |
-
-## Libraries
-
-Capsh is also built from 652 Rust crates and 9 JavaScript packages. Their licences:
-
-- Rust crates: Apache-2.0 or MIT (403), MIT (143), Apache-2.0 or MIT or Zlib (21), Unicode-3.0 (18), MIT or Unlicense (11), Apache-2.0 (9), MPL-2.0 (7), Apache-2.0 or Apache-2.0 WITH LLVM-exception or MIT (5), and 35 under other open-source licences.
-- JavaScript packages: @tauri-apps/api (Apache-2.0 OR MIT); abslink (Apache-2.0); jassub (LGPL-2.1-or-later AND (FTL OR GPL-2.0-or-later) AND MIT AND MIT-Modern-Variant AND ISC AND NTP AND Zlib AND BSL-1.0); lfa-ponyfill (MIT); react (MIT); react-dom (MIT); rvfc-polyfill (GPL-3.0: not included in the app (replaced by an empty module)); scheduler (MIT); throughput (MIT).
-
-The complete list, with every library, version, licence and source, is installed with the app
-(`THIRD_PARTY_NOTICES.txt` in its program folder) and is in
-[`src-tauri/resources/THIRD_PARTY_NOTICES.txt`](src-tauri/resources/THIRD_PARTY_NOTICES.txt).
 
 ## Contact
 
