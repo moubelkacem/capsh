@@ -2,10 +2,7 @@
 
 Capsh turns the speech in your videos into
 word-by-word captions, lets you style and correct them, and exports a new
-video with the captions in the picture. Everything runs on your computer:
-your videos and words are never uploaded. The one exception is optional and
-off until you turn it on: **Google Translate drafts** (section 6) send the
-caption text — never the video or the audio — to Google.
+video with the captions in the picture.
 
 **Layout.** The bar at the top holds **Projects**, the open project's name
 and **Import video**, and **Settings** (gear, right). Settings has a list of
@@ -51,8 +48,7 @@ Before generating captions you can:
 
 - Open **Names and terms** and list names, brands or technical words, one
   per line. Speech recognition is told to expect them. To fix a word the
-  recognizer keeps getting wrong, write `heard => written` (for example
-  `clawed => Claude`); it is corrected after recognition. The list is kept
+  recognizer keeps getting wrong, write it is corrected after recognition. The list is kept
   for all your projects.
 - Tick **Clean up the sound first** for quiet speech, background noise or
   music. Only the copy used for recognition is cleaned; your video is not
